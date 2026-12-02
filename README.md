@@ -28,6 +28,12 @@ https://doi.org/10.7937/K9/TCIA.2017.3R3FVZ08
 
 Raw and processed CT volumes are not included in this repository.
 
+## Trained Models
+
+The trained coarse and fine model checkpoints are available under
+[Releases](https://github.com/caiofg4/thoracic-organ-segmentation/releases).
+Download the checkpoints and place them in a local `best_models/` directory.
+
 ## Execution
 
 Preprocessing and evaluation were performed locally, while most model training was performed on Kaggle using two NVIDIA T4 GPUs. File paths and experiment-specific hyperparameters may need to be adjusted before running the notebooks.
