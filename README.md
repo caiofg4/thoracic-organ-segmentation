@@ -36,7 +36,7 @@ Download the checkpoints and place them in a local `best_models/` directory.
 
 ## Execution
 
-Preprocessing and evaluation were performed locally, while most model training was performed on Kaggle using two NVIDIA T4 GPUs. File paths and experiment-specific hyperparameters may need to be adjusted before running the notebooks.
+Preprocessing and evaluation were performed locally, while most model training was performed on Kaggle using two NVIDIA T4 GPUs. File paths may need to be adjusted to reflect the local directory structure and dataset locations. Experiment-specific hyperparameters may also need to be adjusted to reproduce individual experiments.
 
 ## Acknowledgments
 
