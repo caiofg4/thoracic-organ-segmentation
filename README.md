@@ -46,7 +46,7 @@ The U-Net architecture is based on Ronneberger et al. (2015) [3], and its implem
 
 [1] Yang, J., Sharp, G., Veeraraghavan, H., Van Elmpt, W., Dekker, A., Lustberg, T., and Gooding, M. (2017). Data from Lung CT Segmentation Challenge (LCTSC). The Cancer Imaging Archive. https://doi.org/10.7937/K9/TCIA.2017.3R3FVZ08
 
-[2] Yang, J., et al. (2018). Autosegmentation for thoracic radiation treatment planning: A grand challenge at AAPM 2017. *Medical Physics*, 45(10), 4568–4581. https://doi.org/10.1002/mp.13131
+[2] Yang, J., et al. (2018). Autosegmentation for thoracic radiation treatment planning: A grand challenge at AAPM 2017. *Medical Physics*, 45(10), 4568–4581. https://doi.org/10.1002/mp.13141
 
 [3] Ronneberger, O., Fischer, P., and Brox, T. (2015). U-Net: Convolutional networks for biomedical image segmentation. *Medical Image Computing and Computer-Assisted Intervention (MICCAI)*, 234–241. https://doi.org/10.1007/978-3-319-24574-4_28
 
